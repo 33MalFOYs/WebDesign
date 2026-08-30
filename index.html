@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Coffee Website</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5efe7;
+            color: #3b2a22;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header {
+            background: #4a2d22;
+            padding: 18px 0;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-link {
+            color: #f3e7d8;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 12px;
+            border-radius: 8px;
+            transition: background 0.2s ease;
+        }
+
+        .nav-link:hover {
+            background: #7a4d3a;
+        }
+
+        main {
+            padding: 40px 0;
+        }
+
+        section {
+            background: #fffaf5;
+            border: 1px solid #e3d4c2;
+            border-radius: 14px;
+            padding: 25px 30px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 10px rgba(74, 45, 34, 0.05);
+        }
+
+        h1, h2 {
+            color: #4a2d22;
+            margin-top: 0;
+        }
+
+        h1 {
+            font-size: 2.4rem;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+        }
+
+        p, li {
+            color: #5b4137;
+        }
+
+        ul, ol {
+            padding-left: 20px;
+        }
+
+        .socials {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .socials li a {
+            display: inline-block;
+            background: #b97a5a;
+            color: white;
+            text-decoration: none;
+            padding: 10px 16px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .socials li a:hover {
+            background: #8d5b42;
+        }
+
+        footer {
+            background: #2f1d17;
+            color: #f2e7db;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <ul>
+                    <li><a class="nav-link" href="#home">Home</a></li>
+                    <li><a class="nav-link" href="project.html">Projects</a></li>
+                    <li><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" id="home">
+        <section>
+            <h1>Welcome to My Website</h1>
+            <p>I am Dara, a university student learning web development and building projects step by step.</p>
+        </section>
+
+        <section>
+            <h2>About me</h2>
+            <p><b>Dara</b> is a university student.</p>
+            <p><b>Dara</b> is doing nothing.</p>
+            <hr>
+            <h2>Skills</h2>
+            <ul>
+                <li>Javascript</li>
+                <li>Database</li>
+                <li>C++</li>
+                <li>Web Design</li>
+                <li>HTML</li>
+                <li>CSS</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>This month's goals</h2>
+            <ol>
+                <li>Learn more about web development</li>
+                <li>Complete a personal project</li>
+                <li>Improve coding skills</li>
+            </ol>
+        </section>
+
+        <section id="contact">
+            <h2>Find me online</h2>
+            <ul class="socials">
+                <li><a href="https://www.linkedin.com" target="_blank">LinkedIn</a></li>
+                <li><a href="https://www.github.com" target="_blank">GitHub</a></li>
+                <li><a href="https://www.twitter.com" target="_blank">Twitter</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2026 My Website. All rights reserved.
+    </footer>
+</body>
+</html>
